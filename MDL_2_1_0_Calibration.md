@@ -13,4 +13,4 @@ Let goed op: **Size Y 400** en de **offset Y 400.** Dit is om de brandbreedte te
 
 Origin positie:
 
-[![CalibrationFromGrid](CalibrationFromGrid.png)](https://github.com/Foodjet-BV/Manuals/blob/main/Images/CalibrationFromGrid.png)
+![Calibration From Grid](https://github.com/Foodjet-BV/Manuals/blob/main/Images/CalibrationFromGrid.png)
