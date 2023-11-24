@@ -8,7 +8,7 @@ transportrichting liggen
 **Instellingen:**
 Let goed op: **Size Y 400** en de **offset Y 400.** Dit is om de brandbreedte te verlagen.
 
-![PlatformConfiguration](PlatformConfiguration.png)
+![Platform Configuration](https://github.com/Foodjet-BV/Manuals/blob/main/Images/PlatformConfiguration.png)
 
 
 Origin positie:
